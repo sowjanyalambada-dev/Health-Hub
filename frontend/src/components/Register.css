@@ -1,0 +1,52 @@
+/* Container for register page */
+.register-container {
+  background-color: #e3f2fd; /* soft blue background */
+  border-radius: 12px;
+  padding: 30px;
+  width: 350px;
+  margin: 60px auto;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.register-container h2 {
+  color: #1565c0; /* deep blue */
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Input fields */
+.register-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #90caf9;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font-size: 14px;
+}
+
+/* Button */
+.register-container button {
+  background-color: #1565c0; /* blue button */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.register-container button:hover {
+  background-color: #0d47a1; /* darker blue on hover */
+}
+
+/* Footer */
+.register-container footer {
+  font-size: 12px;
+  color: #777;
+  margin-top: 20px;
+}

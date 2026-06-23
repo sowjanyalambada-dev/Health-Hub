@@ -1,0 +1,79 @@
+/* Dashboard.css */
+
+.dashboard-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #e09fcf;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(11, 227, 72, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #8d13c1;
+}
+
+button {
+  background: #04090d;
+  color: #b86bab;
+  border: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #044819;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+form input,
+form textarea {
+  margin: 6px 0;
+  padding: 10px;
+  border: 1px solid #630ae8;
+  border-radius: 4px;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+form button {
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #c1c1c9;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+li strong {
+  color: #1d12e1;
+}
+
+li div {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #1a1b18;
+}
